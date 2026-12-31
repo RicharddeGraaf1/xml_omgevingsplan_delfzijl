@@ -15,6 +15,10 @@
          <objecttype>Gebiedsaanwijzing</objecttype>
       </Bestand>
       <Bestand>
+         <naam>owKaart.xml</naam>
+         <objecttype>Kaart</objecttype>
+      </Bestand>
+      <Bestand>
          <naam>owLocaties.xml</naam>
          <objecttype>Gebiedengroep</objecttype>
          <objecttype>Gebied</objecttype>

@@ -77,14 +77,6 @@
                      </k:normweergave>
                   </k:Kaartlaag>
                   <k:Kaartlaag>
-                     <k:identificatie>nl.imow-gm1979.kaartlaag.niveau5</k:identificatie>
-                     <k:naam>Bouwen toegestaan</k:naam>
-                     <k:niveau>5</k:niveau>
-                     <k:activiteitlocatieweergave>
-                        <r:ActiviteitLocatieaanduidingRef xlink:href="nl.imow-gm1979.activiteitlocatieaanduiding.bouwwerkbouwenart13x2"/>
-                     </k:activiteitlocatieweergave>
-                  </k:Kaartlaag>
-                  <k:Kaartlaag>
                      <k:identificatie>nl.imow-gm1979.kaartlaag.niveau6</k:identificatie>
                      <k:naam>Casino</k:naam>
                      <k:niveau>6</k:niveau>
